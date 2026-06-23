@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TalkHub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+ <script>
+     const username = localStorage.getItem("username");
+
+      if(!username)
+      {
+         window.location.href="login.html";
+      }
+ </script>
+<body>
+
+<div class="container">
+
+    <div class="sidebar">
+
+        <!-- LOGO at top like WhatsApp -->
+        <div class="logo">
+            <img src="logo" alt="TalkHub" width="42" height="42" style="border-radius:12px; display:block;">
+        </div>
+
+        <div class="menu">
+            <div class="icon">💬</div>
+            <div class="icon">📞</div>
+            <div class="icon">⚙️</div>
+        </div>
+
+    </div>
+
+
+    <!-- LEFT PANEL -->
+    <div class="left">
+
+        <div class="chat">
+            <h2>Chats</h2>
+
+            <div class="icons">
+                <span>+</span>
+                <span>⋮</span>
+            </div>
+        </div>
+
+        <div class="search">
+            <input type="text" id="searchuser" placeholder="Search or Start a new chat...">
+        </div>
+
+        <div class="contact-list">
+
+            <ul id="contactList">
+                <!-- Contact item -->
+                <li class="contact">
+                    <div class="profile">
+                    </div>
+                    <div class="mess">
+                      <div class="name">John</div>
+                      <div class="last">Hello</div>
+                    </div>
+                    
+                </li>
+
+                <li class="contact">
+                    <div class="profile">
+                    </div>
+                    <div class="mess">
+                      <div class="name">Alice</div>
+                      <div class="last">How are you?</div>
+                    </div>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+
+     <!-- RESIZE BAR -->
+    <div class="resize-bar" id="resizeBar"></div>
+
+
+    <!-- RIGHT PANEL -->
+    <div class="right">
+
+    <div class="chat-header" id="chatHeader">
+        <div class="profile"></div>
+        <div class="chat-name" id="chatName">Select a chat</div>
+    </div>
+
+    <div class="old-messages" id="messages">
+        
+    </div>
+
+    <div class="message-type">
+        <input type="text" id="messageInput" placeholder="Type a message...">
+        <button id="sendBtn">Send</button>
+    </div>
+
+</div>
+
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/sockjs-client@1/dist/sockjs.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/stompjs/lib/stomp.min.js"></script>
+
+<script src="script.js"></script>
+<script src="search.js"></script>
+
+</body>
+</html>

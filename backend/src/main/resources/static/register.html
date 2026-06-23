@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+
+  <style>
+
+
+    body{
+        font-family: Arial;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+    }
+
+    .box{
+        
+        border:1px solid gray;
+        border-radius: 10px;
+        padding:30px;
+        width:250px;
+    }
+
+    input{
+        width: 100%;
+        margin:8px 0;
+        padding:6px;
+    }
+
+    button{
+        width:100%;
+        padding:8px;
+        background-color :blue;
+        color: white;
+        cursor:pointer;
+    }
+
+    .box h3{
+        text-align:center;
+    }
+  </style>
+<body>
+
+
+    <div class="box">
+
+        <h3>Register</h3>
+        <input type="text" id="name" placeholder="userName">
+        <input type="text" id="email" placeholder="Email">
+        <input type="password" id="password" placeholder="Password">
+        <button onclick="register()">Register</button>
+
+        <p>Already have an account? <a href="login.html">Login</a></p>
+
+    </div>
+
+    <script src="register.js"></script>
+    
+</body>
+</html>
